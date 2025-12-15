@@ -6,3 +6,5 @@ $ sh mqadmin updatetopic -t DelayTestTopic -c DefaultCluster -a +message.type=DE
 sh mqadmin topicRoute -t DelayTestTopic
 
 sh mqadmin deleteTopic -c DefaultCluster -t DelayTestTopic
+
+> https://rocketmq.apache.org/zh/docs/featureBehavior/02delaymessage
